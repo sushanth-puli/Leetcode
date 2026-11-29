@@ -285,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/sushanth-puli/Leetcode/tree/master/0399-evaluate-division) |
 | [1267-count-servers-that-communicate](https://github.com/sushanth-puli/Leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/sushanth-puli/Leetcode/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
+| [2076-process-restricted-friend-requests](https://github.com/sushanth-puli/Leetcode/tree/master/2076-process-restricted-friend-requests) |
 ## Backtracking
 |  |
 | ------- |
@@ -484,6 +485,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/sushanth-puli/Leetcode/tree/master/0399-evaluate-division) |
+| [2076-process-restricted-friend-requests](https://github.com/sushanth-puli/Leetcode/tree/master/2076-process-restricted-friend-requests) |
 ## Shortest Path
 |  |
 | ------- |
